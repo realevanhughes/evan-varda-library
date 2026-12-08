@@ -3,7 +3,9 @@
     "LABEL": "Maze Lattice",
     "DESCRIPTION": "A geometric maze-like lattice with hexagonal Truchet patterns and edge shading, converted from Shadertoy for VDMX6 (ISF/Metal).",
     "CATEGORIES": [
-        "Generator"
+        "Generator",
+        "Fractal",
+        "3D Worlds"
     ],
     "VSN": "1.0",
     "INPUTS": []

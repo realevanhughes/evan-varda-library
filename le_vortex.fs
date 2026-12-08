@@ -1,6 +1,7 @@
 /*{
     "CATEGORIES": [
-        "Generator"
+        "Generator",
+        "3D Worlds"
     ],
     "CREDIT": "Leon Denise <https://www.shadertoy.com/user/leon>",
     "DESCRIPTION": "Tribute to Marc-Antoine Mathieu, converted from <https://www.shadertoy.com/view/XlfBR7>",

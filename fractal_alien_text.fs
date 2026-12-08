@@ -2,7 +2,10 @@
     "DESCRIPTION": "Fractal alien text generator",
     "CREDIT": "by joshpbatty",
     "ISFVSN": "2.0",
-    "CATEGORIES": ["Generator"],
+    "CATEGORIES": [
+        "Generator",
+        "Fractal"
+    ],
     "INPUTS": [
         {"NAME": "scrollSpeed", "TYPE": "float", "DEFAULT": 0.2, "MIN": -0.3, "MAX": 0.3},
         {"NAME": "dimensions", "TYPE": "float", "DEFAULT": 2.0, "MIN": 1.0, "MAX": 8.0},

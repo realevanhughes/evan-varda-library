@@ -3,7 +3,8 @@
     "DESCRIPTION": "Organic flowing color blob bands with color controls",
     "CREDIT": "ChatGPT",
     "CATEGORIES": [
-        "Generator"
+        "Generator",
+        "Noise & Flow"
     ],
     "INPUTS": [
         {

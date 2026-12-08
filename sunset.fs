@@ -4,7 +4,7 @@
     "ISFVSN": "2",
     "CATEGORIES": [
         "Generator",
-        "Landscape"
+        "Simulation"
     ],
     "INPUTS": [
         {

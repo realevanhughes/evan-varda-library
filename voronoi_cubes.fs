@@ -2,7 +2,9 @@
     "CREDIT": "by mojovideotech",
     "DESCRIPTION": "",
     "CATEGORIES": [
-        "Generator"
+        "Generator",
+        "Pattern",
+        "3D Worlds"
     ],
     "INPUTS": [
         {

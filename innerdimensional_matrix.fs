@@ -1,7 +1,9 @@
 /*{
     "CREDIT": "by mojovideotech",
     "CATEGORIES": [
-        "Generator"
+        "Generator",
+		"Pattern",
+		"3D Worlds"
     ],
     "DESCRIPTION": "",
     "INPUTS": [

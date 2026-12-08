@@ -2,7 +2,10 @@
     "CREDIT": "Joseph Fiola",
     "DESCRIPTION": "zebre wave gen",
     "ISFVSN": "2.0",
-    "CATEGORIES": ["Generator"],
+    "CATEGORIES": [
+        "Generator",
+        "Noise & Flow"
+    ],
     "INPUTS": [
         {"NAME": "lineScale", "TYPE": "float", "DEFAULT": 2.0, "MIN": 0.0005, "MAX": 10.0},
         {"NAME": "harmonic", "TYPE": "float", "DEFAULT": 2.0, "MIN": 0.0, "MAX": 200.0},

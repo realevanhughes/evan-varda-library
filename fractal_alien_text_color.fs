@@ -1,6 +1,7 @@
 /*{
     "CATEGORIES": [
-        "Generator"
+        "Generator",
+        "Fractal"
     ],
     "DESCRIPTION": "Fractal Alien Text",
     "ISFVSN": "2",

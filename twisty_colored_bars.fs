@@ -2,7 +2,8 @@
     "CREDIT": "by mojovideotech",
     "DESCRIPTION": "based on http://glslsandbox.com/e#42684.2",
     "CATEGORIES": [
-        "Generator"
+        "Generator",
+        "Pattern"
     ],
     "INPUTS": [
         {

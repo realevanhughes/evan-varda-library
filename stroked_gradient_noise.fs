@@ -3,7 +3,8 @@
     "DESCRIPTION": "Retro organic blob bands with vintage print contour",
     "CREDIT": "ChatGPT",
     "CATEGORIES": [
-        "Generator"
+        "Generator",
+        "Noise & Flow"
     ],
     "INPUTS": [
         {

@@ -2,7 +2,8 @@
     "CREDIT": "Generated",
     "DESCRIPTION": "Moving distorted lines across the full screen, inspired by Op Art, with a controllable central line color",
     "CATEGORIES": [
-        "Generator"
+        "Generator",
+        "Noise & Flow"
     ],
     "INPUTS": [
         {

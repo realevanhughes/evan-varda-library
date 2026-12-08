@@ -1,6 +1,7 @@
 /*{
     "CATEGORIES": [
-        "Generator"
+        "Generator",
+        "Simulation"
     ],
     "DESCRIPTION": "Automatically converted from https://www.shadertoy.com/view/Ms2SD1",
     "INPUTS": [

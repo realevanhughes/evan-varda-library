@@ -2,7 +2,8 @@
     "CREDIT": "Joseph Fiola, based on work by Patricio Gonzalez and @kyndinfo",
     "DESCRIPTION": "",
     "CATEGORIES": [
-        "Generator"
+        "Generator",
+        "Noise & Flow"
     ],
     "INPUTS": [
         {

@@ -1,7 +1,8 @@
 /*{
     "CREDIT": "by Harald Walker",
     "CATEGORIES": [
-        "Generator"
+        "Generator",
+        "Pattern"
     ],
     "DESCRIPTION": "Overlapping animated panes with XOR-style color mixing",
     "INPUTS": [

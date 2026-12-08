@@ -2,7 +2,7 @@
     "CREDIT": "by mojovideotech",
     "CATEGORIES": [
         "Generator",
-        "equirectangular"
+        "Noise & Flow"
     ],
     "DESCRIPTION": "",
     "INPUTS": [

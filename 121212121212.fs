@@ -3,7 +3,8 @@
     "CREDIT": "Generated for Media Art",
     "ISFVSN": "2",
     "CATEGORIES": [
-        "Generator"
+        "Generator",
+        "Pattern"
     ],
     "INPUTS": [
         {
