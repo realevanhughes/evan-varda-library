@@ -2,7 +2,7 @@
     "CREDIT": "by mojovideotech",
     "DESCRIPTION": "",
     "CATEGORIES": [
-        "generator"
+        "Generator"
     ],
     "INPUTS": [
         {

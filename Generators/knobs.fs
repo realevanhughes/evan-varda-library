@@ -4,7 +4,8 @@
     "CATEGORIES": [
         "Raymarching",
         "Techno",
-        "Modular"
+        "Modular",
+        "Generator"
     ],
     "INPUTS": [
         {

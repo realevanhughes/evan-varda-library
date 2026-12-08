@@ -24,7 +24,10 @@
             "MIN": 0.0,
             "MAX": 3.0
         }
-    ]
+    ],
+    "CATEGORIES": [
+            "Generator"
+    ],
 }*/
 
 #version 450

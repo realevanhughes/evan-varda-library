@@ -1,7 +1,7 @@
 /*{
     "CREDIT": "by mojovideotech",
     "CATEGORIES": [
-        "generator",
+        "Generator",
         "hex",
         "truchet"
     ],

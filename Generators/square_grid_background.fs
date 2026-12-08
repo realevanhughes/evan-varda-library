@@ -2,7 +2,7 @@
     "CREDIT": "by axiomcrux",
     "DESCRIPTION": "",
     "CATEGORIES": [
-        "generator"
+        "Generator"
     ],
     "INPUTS": [
         {
