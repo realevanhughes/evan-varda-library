@@ -25,19 +25,19 @@ If you want to have them automatically show up, continue with these instructions
 ### Linux
 ```bash
 cd ~/.local/share/varda/shaders
-git clone https://github.com/realevanhughes/varda-shader-library.git
+git clone https://github.com/realevanhughes/evan-varda-library.git
 ```
 
 ### Mac
 ```bash
 cd ~/Library/Application Support/Varda/Shaders
-git clone https://github.com/realevanhughes/varda-shader-library.git
+git clone https://github.com/realevanhughes/evan-varda-library.git
 ```
 
 ### Windows
 ```bash
 cd %APPDATA%\Varda\Shaders
-git clone https://github.com/realevanhughes/varda-shader-library.git
+git clone https://github.com/realevanhughes/evan-varda-library.git
 ```
 # Licensing
 No changes have been made to attribution contained within each .fs shader.
